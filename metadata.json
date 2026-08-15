@@ -1,0 +1,6 @@
+{
+  "name": "AgriPrice Ethiopia",
+  "description": "Real-time Ethiopian agricultural market prices, AI forecasting, multi-language support (English, Amharic, Afaan Oromo), and farmer-buyer direct marketplace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
